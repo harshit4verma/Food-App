@@ -1,0 +1,6 @@
+{
+  "name": "CampusBite — Pickup Slot & Express Canteen",
+  "description": "Reserve 15-minute express pickup slots and pre-order freshly prepared campus canteen meals at North Campus Block B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

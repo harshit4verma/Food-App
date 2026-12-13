@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Status Colors */
+  --color-success: #1B6E38;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #D3F4DC;
+  --color-on-success-container: #0B4620;
+  --color-warning: #9A5B00;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFE8C2;
+  --color-on-warning-container: #613700;
+
+  /* Light Palette Tokens */
+  --color-light-primary: #AC2D00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D24212;
+  --color-light-on-primary-container: #FFFBFF;
+  --color-light-secondary: #37608F;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #A1C9FE;
+  --color-light-on-secondary-container: #2A5483;
+  --color-light-tertiary: #735544;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #8E6E5B;
+  --color-light-on-tertiary-container: #FFFBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #261814;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #EFD4CD;
+  --color-light-surface-bright: #FFF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF1ED;
+  --color-light-surface-container: #FFE9E4;
+  --color-light-surface-container-high: #FEE2DB;
+  --color-light-surface-container-highest: #F8DDD5;
+  --color-light-on-surface: #261814;
+  --color-light-surface-variant: #FFDBD1;
+  --color-light-on-surface-variant: #5A413A;
+  --color-light-outline: #8E7068;
+  --color-light-outline-variant: #E3BFB5;
+  --color-light-inverse-surface: #3D2D28;
+  --color-light-inverse-on-surface: #FFEDE8;
+  --color-light-inverse-primary: #FFB5A0;
+
+  /* Typography */
+  --font-display: "Epilogue", sans-serif;
+  --font-headline: "Epilogue", sans-serif;
+  --font-title: "Be Vietnam Pro", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+  --font-label: "Be Vietnam Pro", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Type Scale */
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 3rem;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.875rem;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 1.125rem;
+  --text-headline-sm--line-height: 1.5rem;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.375rem;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.5rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.25rem;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1rem;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.75rem;
+  --text-label-md--line-height: 1rem;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 0.875rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--letter-spacing: 0.2px;
+  --text-mono-md--font-weight: 600;
+
+  --text-mono-lg: 1.25rem;
+  --text-mono-lg--line-height: 1.625rem;
+  --text-mono-lg--letter-spacing: 0.5px;
+  --text-mono-lg--font-weight: 700;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
